@@ -76,3 +76,16 @@ friction — likely candidates:
 - No production-hardening pass (rate limiting, retry/backoff on Plaid sync,
   observability/logging) — this is an MVP skeleton, not a hardened
   production deploy
+
+## Engineering portfolio
+
+A responsive professional portfolio site is maintained in `portfolio/index.html`. It highlights LedgerAI, the standalone RAG pipeline, and the multi-agent orchestrator, with links to source code and demonstrations.
+
+To publish it with GitHub Pages:
+
+1. Open **Settings → Pages** for this repository.
+2. Set the build and deployment source to **GitHub Actions**.
+3. Push changes to `portfolio/` or run the **Deploy portfolio to GitHub Pages** workflow manually.
+
+After the first successful deployment, the expected project-site URL is:
+`https://abie2117.github.io/ledgerai/`
